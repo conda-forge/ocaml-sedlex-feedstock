@@ -13,3 +13,5 @@ provider:
   linux_aarch64: default
   osx_arm64: default
   win_arm64: default
+bot:
+  automerge: true
